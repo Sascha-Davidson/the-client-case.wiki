@@ -7,4 +7,4 @@ Voor de informatie die ik nodig heb om hun website goed te kunnen maken heb ik e
 # User story ✍️
 Er waren verschillende user story’s waaruit je kon kiezen. Ik heb uiteindelijk gekozen voor de user story: #8 Als organisatie wil ik voorbeelden krijgen van websites/app die voldoen aan de criteria.
 
-<img src="https://user-images.githubusercontent.com/112861160/199320350-c7f65ee1-bcbd-40c1-857f-d6ad17b182ab.png" width="800px">
+<img src="https://user-images.githubusercontent.com/112861160/199320350-c7f65ee1-bcbd-40c1-857f-d6ad17b182ab.png" width="100%">
