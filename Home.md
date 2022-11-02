@@ -7,4 +7,4 @@ Inhoud
 * Testen
 * Integreren
 
-<img src="https://user-images.githubusercontent.com/112861160/199308012-66b94b94-be18-4f6c-9013-65dc3e5b55ea.png" width=" 400px">
+![vervoerregio-logo](https://user-images.githubusercontent.com/112861160/199519393-c0f33605-3e44-41a9-b08a-13f89efe2bee.svg)
