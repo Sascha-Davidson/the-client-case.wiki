@@ -20,6 +20,8 @@ Als design heb ik gekozen om te beginnen met een image in mijn details. Dit om t
 ![image](https://user-images.githubusercontent.com/112861160/199703065-ecb237d1-2c80-42f6-9de8-8ca8edae9078.png)
 <br><br><br>
 
+# Na de herfst vakantie
+
 Een van de dingen die als feedback kregen is dat ze een landing pagina wilden hebben. Hiervoor heb ik een nieuwe design gemaakt en met beter werkende technieken in mijn design. zoals  het gebruik van position absolute & positon reletive voor de curve van hun huistyle. Ook heb ik de logo vervangen voor een svg zodat de qualitijd beter is & een svg va-favicon zodat deze met beter kwaliteit staan.
 
 ![image](https://user-images.githubusercontent.com/112861160/199704936-f6960a0d-0f61-44aa-8c03-7e04b64aaa05.png)
