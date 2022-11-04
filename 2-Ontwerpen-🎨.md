@@ -19,6 +19,14 @@ Bij Deze keek ik goed naar de user story die ik heb gekozen en heb mijn design d
 
 <br><br><br>
 
+# Vervoerregio huisstyle curve
+
+Ik heb ook zitten na denken hoe ik mijn header beter kan laten zien. Ik zag in hun huisstyle dat ze deze regels voor dit vormpje hebben zo ik heb zitten nadenken hoe ik mijn website meer responsieve kan maken zonder een clip path over mijn hele pagina breete. Dit is de resultaat die ik bedacht heb. 
+
+<img src="https://user-images.githubusercontent.com/112861160/200085215-7daffba6-2fd3-4130-a744-0fdd7f71aa36.jpg" width="400px">
+
+<br><br><br>
+
 # New design
 Ik vond de design die ik had niet de kwaliteit hebben waarvan de opening duidelijk is waar je bent en wat je hier kan doen. Daarom heb ik op google gekeken naar design keuzen om de landing pagina een mooier design te geven. Wat mij vooral belangrijk leek is het niet gebruiken van een vul width header image. Vandaar dat ik mijn header om een wat apartere manier heb zitten desigen.
 
